@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CSE001",
+    "name": "Aarav Sharma",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "aarav.sharma@college.edu"
+  },
+  {
+    "id": "CSE002",
+    "name": "Diya Patel",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "diya.patel@college.edu"
+  },
+  {
+    "id": "CSE003",
+    "name": "Rohan Das",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "rohan.das@college.edu"
+  },
+  {
+    "id": "CSE004",
+    "name": "Ananya Mishra",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "ananya.mishra@college.edu"
+  },
+  {
+    "id": "CSE005",
+    "name": "Kabir Khan",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "kabir.khan@college.edu"
+  },
+  {
+    "id": "CSE006",
+    "name": "Ishita Roy",
+    "department": "CSE",
+    "semester": 5,
+    "section": "A",
+    "email": "ishita.roy@college.edu"
+  },
+  {
+    "id": "CSE007",
+    "name": "Aditya Nayak",
+    "department": "CSE",
+    "semester": 5,
+    "section": "B",
+    "email": "aditya.nayak@college.edu"
+  },
+  {
+    "id": "CSE008",
+    "name": "Sneha Reddy",
+    "department": "CSE",
+    "semester": 5,
+    "section": "B",
+    "email": "sneha.reddy@college.edu"
+  },
+  {
+    "id": "CSE009",
+    "name": "Vikram Singh",
+    "department": "CSE",
+    "semester": 5,
+    "section": "B",
+    "email": "vikram.singh@college.edu"
+  },
+  {
+    "id": "ECE001",
+    "name": "Priya Sahu",
+    "department": "ECE",
+    "semester": 3,
+    "section": "A",
+    "email": "priya.sahu@college.edu"
+  },
+  {
+    "id": "ECE002",
+    "name": "Arjun Mehta",
+    "department": "ECE",
+    "semester": 3,
+    "section": "A",
+    "email": "arjun.mehta@college.edu"
+  },
+  {
+    "id": "ECE003",
+    "name": "Neha Gupta",
+    "department": "ECE",
+    "semester": 3,
+    "section": "A",
+    "email": "neha.gupta@college.edu"
+  }
+]
